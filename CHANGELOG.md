@@ -1,3 +1,31 @@
+## 1.17.0
+
+### Features
+
+- Sign up and sign in with Apple or Google on iOS, and with Google on Android
+- Convert: convert between Bitcoin and Spark
+
+### Improvements
+
+- Unified loading buttons, close and back buttons, and the floating action bar across the app
+- Deposits now have a transaction details view
+- Security: the app now shows a warning when running on a jailbroken or rooted device
+- Buy: providers now load faster
+- Localization: iOS permission prompts are now translated
+- Send: removed the gray band behind the Continue button on Android
+- Basic compatibility fixes for iPhone Duo devices
+
+### Fixes
+
+- Convert: fixed the Providers sheet reappearing after going back with no way to close it; the provider logo no longer flashes when clearing an amount
+- Deposit and verification screens: fixed quotes without a payment link, support links and accidental double-tap navigation; selecting Tether Wallet now replaces the QR screen instead of stacking Receive screens
+- Verification code (OTP) screen: fixed copy; the Continue button now stays visible above the keyboard
+- Transaction history: gasless Solana fee legs and disabled or hidden transaction types are no longer shown
+- Spark: balance now updates right after receiving a transfer
+- Logging out now locks the wallet safely even while another wallet operation is running, and exits onboarding screens cleanly
+- Notifications: device notification settings now open on the first tap, and notifications turn on automatically once allowed
+- Layout and styling fixes: Welcome screen alignment and layout at different screen zoom levels; scrolling, text alignment and background colors on deposit and verification screens; Convert picker close buttons and selected rows now match the design
+
 ## 1.16.0
 
 ### Features
