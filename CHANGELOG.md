@@ -1,3 +1,33 @@
+## 1.18.0
+
+### Features
+
+- Offline Payments, with support for USDT on Ethereum and Arbitrum
+- Tap to Send (Android): tap two phones together from the Receive screen to open Send
+- Backups: Android wallet backups can now be restored on iOS
+- Inbox for announcements
+- Basic iPhone Duo support, with fixed layouts for Receive, Send and bottom sheets
+
+### Improvements
+
+- Faster app startup
+- Convert (BTC ↔︎ Spark): stronger Spark → BTC safety checks, more reliable reconciliation of on-chain deposits into Spark, and BTC conversion available in more cases; long-running Spark conversions now perform better
+- Convert: the receive option is now pre-filled when only one BTC on-chain ↔︎ Spark route is available, and pre-filled amounts are recalculated when you change the source asset
+- Settings: backup reminders now name your cloud provider and highlight the action
+- Updated back and close buttons across the app
+
+### Fixes
+
+- Convert: BTC ↔︎ Spark history no longer shows duplicate rows; on-chain BTC → Spark transaction details now match the design, with Bitcoin deposit rows merged
+- Convert: corrected Max spendable amounts on Spark and in on-device BTC ↔︎ Spark quotes; only pairs a provider can route are offered (unsupported USDT/BTC pairs removed); fixed Max auto-refresh and stale Spark balances
+- Convert: Added Li.Fi as new additional provider
+- Convert: more accurate fee and balance calculations for Ethereum reserves and Solana USDT0 fees (Kora); floating-rate MoonPay quotes are now marked as estimates instead of 1:1; fixed the approximate (≈) symbol display
+- Backups: restoring from iCloud and Google Drive is more reliable, with automatic retries; fixed restoring Android backups; Google Drive now appears as an additional backup option, with accurate backup status; store builds use the production iCloud (CloudKit) environment
+- Stability and privacy: fixed a launch crash on iOS 16–17 and an Android crash on the Inbox error state; the Inbox unread count no longer refetches repeatedly during errors; requests without authentication no longer trigger 403 errors; email addresses and backup file names are now redacted from HTTP logs
+- Layout and styling fixes: toggles, deposit address QR code and token chip, and Android refresh indicator theme; removed a gray band behind the Continue button on Android; better keyboard scrolling on email onboarding screens at increased zoom
+- Other fixes: suggestion chips in Send now keep the SATS unit; Buy’s currency selector shows full currency codes; fixed state handling in the secret phrase grid; transaction list timers are cleared when you leave the screen
+
+
 ## 1.17.0
 
 ### Features
